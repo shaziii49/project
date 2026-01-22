@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-01-18T04:12:14.703055",
+  "dataset_size": 1000,
+  "num_features": 21,
+  "num_classes": 4,
+  "num_clusters": 5,
+  "classification": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "cv_mean": 1.0,
+    "cv_std": 0.0
+  },
+  "clustering": {
+    "n_clusters": 5,
+    "silhouette_score": 0.2696764635543639
+  },
+  "association": {
+    "num_patterns": 93,
+    "num_rules": 211
+  },
+  "outliers": {
+    "contamination": 0.1,
+    "num_outliers": 100
+  }
+}
